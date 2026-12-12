@@ -6,7 +6,7 @@ The original scripts use Python with NumPy, pandas, SciPy, scikit-learn, PyTorch
 
 ## Running the experiments
 
-Set BASE_DIR in both experiment scripts to the project directory. The following prepared inputs are required and are not included in this code release.
+Set BASE_DIR in both experiment scripts to the project directory. The following prepared inputs are included in this release. See [Data access and variable definitions](DATA.md) for original sources, row order and array keys. Verify the five archived files with `sha256sum -c SHA256SUMS`.
 
 - data/DEAM/deam_song_level_features.csv
 - data/PMEmo2019/pmemo_song_level_520_eda.csv
